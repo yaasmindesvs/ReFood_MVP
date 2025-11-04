@@ -1,0 +1,3 @@
+🍎 Projeto ReFood: Plataforma Colaborativa para o Reaproveitamento de Alimentos
+
+O Projeto ReFood é uma plataforma colaborativa que visa reduzir significativamente o desperdício de alimentos conectando empresas do setor alimentício (supermercados, restaurantes, feiras, etc.), ONGs e projetos sociais, e consumidores. Nosso principal objetivo é facilitar e rastrear em tempo real o reaproveitamento de excedentes alimentares, transformando um problema ambiental e social em uma oportunidade de impacto positivo e geração de valor ESG (Ambiental, Social e Governança) para todas as partes interessadas.
